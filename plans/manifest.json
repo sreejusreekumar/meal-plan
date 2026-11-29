@@ -1,7 +1,7 @@
 {
-  "version": "a903a4c2cd54",
-  "current": "2026-W48",
-  "next": "2026-W49",
+  "version": "3b6d6a8901e1",
+  "current": "2026-W49",
+  "next": "2026-W50",
   "weeks": [
     {
       "week": "2026-W43",
@@ -58,6 +58,14 @@
         "korean"
       ],
       "file": "2026-W49.json"
+    },
+    {
+      "week": "2026-W50",
+      "startDate": "2026-12-07",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "file": "2026-W50.json"
     }
   ]
 }

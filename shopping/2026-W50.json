@@ -1,0 +1,933 @@
+{
+  "week": "2026-W50",
+  "servings": 4.59,
+  "buy": [
+    {
+      "item": "banana",
+      "qty": 7.0,
+      "exact": 6.88,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Banana with lime and roasted cashews, green tea",
+        "Oats with banana, roasted peanuts and a boiled egg"
+      ]
+    },
+    {
+      "item": "bean sprouts",
+      "qty": 1900.0,
+      "exact": 1881.9,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Bean sprout and herb salad with peanuts and a boiled egg, iced tea",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice"
+      ]
+    },
+    {
+      "item": "bok choy",
+      "qty": 7.0,
+      "exact": 6.88,
+      "unit": "bunch",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Chicken and lemongrass rice soup with bok choy",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "brinjal (eggplant)",
+      "qty": 700.0,
+      "exact": 688.5,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass"
+      ]
+    },
+    {
+      "item": "cabbage",
+      "qty": 800.0,
+      "exact": 734.4,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup"
+      ]
+    },
+    {
+      "item": "carrot",
+      "qty": 10.0,
+      "exact": 9.64,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip"
+      ]
+    },
+    {
+      "item": "chinese broccoli (gai lan)",
+      "qty": 5.0,
+      "exact": 4.59,
+      "unit": "bunch",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan"
+      ]
+    },
+    {
+      "item": "coriander leaves",
+      "qty": 8.0,
+      "exact": 7.11,
+      "unit": "bunch",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Dau hu sot ca chua (tofu in tomato sauce) with brown rice",
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Bean sprout and herb salad with peanuts and a boiled egg, iced tea",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Khoai lang luoc (boiled sweet potato) with a boiled egg, tofu and herb salad",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Cucumber and herb salad with seared tofu cubes and peanuts"
+      ]
+    },
+    {
+      "item": "cos lettuce",
+      "qty": 8.0,
+      "exact": 7.34,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip"
+      ]
+    },
+    {
+      "item": "cucumber",
+      "qty": 31.0,
+      "exact": 30.29,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Seared tofu with soy, chilli, ginger and spring onion",
+        "Dau hu sot ca chua (tofu in tomato sauce) with brown rice",
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Dau phong rang (roasted peanuts with lime, chilli and salt) with cucumber and iced tea",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Khoai lang luoc (boiled sweet potato) with a boiled egg, tofu and herb salad",
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan",
+        "Cucumber and herb salad with seared tofu cubes and peanuts"
+      ]
+    },
+    {
+      "item": "daikon radish",
+      "qty": 6.0,
+      "exact": 5.05,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua"
+      ]
+    },
+    {
+      "item": "dill",
+      "qty": 1.0,
+      "exact": 0.46,
+      "unit": "bunch",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette"
+      ]
+    },
+    {
+      "item": "garlic",
+      "qty": 400.0,
+      "exact": 376.38,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Dau hu sot ca chua (tofu in tomato sauce) with brown rice",
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Rau Muong Xao Toi with Grilled Mackerel",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "ginger",
+      "qty": 200.0,
+      "exact": 188.19,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Seared tofu with soy, chilli, ginger and spring onion",
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "lemongrass",
+      "qty": 21.0,
+      "exact": 20.65,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Rau Muong Xao Toi with Grilled Mackerel",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua"
+      ]
+    },
+    {
+      "item": "lime",
+      "qty": 19.0,
+      "exact": 18.36,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Bean sprout and herb salad with peanuts and a boiled egg, iced tea",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Banana with lime and roasted cashews, green tea",
+        "Rau Muong Xao Toi with Grilled Mackerel",
+        "Dau phong rang (roasted peanuts with lime, chilli and salt) with cucumber and iced tea",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Khoai lang luoc (boiled sweet potato) with a boiled egg, tofu and herb salad",
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice",
+        "Khoai lang nuong (roasted sweet potato) with lime and peanut salt, black tea",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice",
+        "Cucumber and herb salad with seared tofu cubes and peanuts"
+      ]
+    },
+    {
+      "item": "mint leaves",
+      "qty": 4.0,
+      "exact": 3.21,
+      "unit": "bunch",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Bean sprout and herb salad with peanuts and a boiled egg, iced tea",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Khoai lang luoc (boiled sweet potato) with a boiled egg, tofu and herb salad",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip",
+        "Cucumber and herb salad with seared tofu cubes and peanuts"
+      ]
+    },
+    {
+      "item": "morning glory (water spinach)",
+      "qty": 9.0,
+      "exact": 8.03,
+      "unit": "bunch",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Rau Muong Xao Toi with Grilled Mackerel",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice"
+      ]
+    },
+    {
+      "item": "mushrooms",
+      "qty": 500.0,
+      "exact": 459.0,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Chicken and lemongrass rice soup with bok choy",
+        "Chao ca (fish and ginger brown rice congee)"
+      ]
+    },
+    {
+      "item": "onion",
+      "qty": 4.0,
+      "exact": 3.44,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice",
+        "Muc Xao Thom Squid with Pineapple & Tomato"
+      ]
+    },
+    {
+      "item": "pineapple",
+      "qty": 600.0,
+      "exact": 596.7,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice"
+      ]
+    },
+    {
+      "item": "red chilli (fresh)",
+      "qty": 28.0,
+      "exact": 27.54,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Seared tofu with soy, chilli, ginger and spring onion",
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Dau phong rang (roasted peanuts with lime, chilli and salt) with cucumber and iced tea",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "shallots (small onions)",
+      "qty": 900.0,
+      "exact": 895.05,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Dau hu sot ca chua (tofu in tomato sauce) with brown rice",
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Bean sprout and herb salad with peanuts and a boiled egg, iced tea",
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice",
+        "Cucumber and herb salad with seared tofu cubes and peanuts",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "shiitake mushrooms",
+      "qty": 550.0,
+      "exact": 504.9,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan"
+      ]
+    },
+    {
+      "item": "spring onion",
+      "qty": 8.0,
+      "exact": 7.34,
+      "unit": "bunch",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Seared tofu with soy, chilli, ginger and spring onion",
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Dau hu sot ca chua (tofu in tomato sauce) with brown rice",
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "sweet potato",
+      "qty": 5.0,
+      "exact": 4.59,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Khoai lang luoc (boiled sweet potato) with a boiled egg, tofu and herb salad",
+        "Khoai lang nuong (roasted sweet potato) with lime and peanut salt, black tea"
+      ]
+    },
+    {
+      "item": "thai basil",
+      "qty": 3.0,
+      "exact": 2.29,
+      "unit": "bunch",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice"
+      ]
+    },
+    {
+      "item": "tomato",
+      "qty": 49.0,
+      "exact": 48.2,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Dau hu sot ca chua (tofu in tomato sauce) with brown rice",
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Rau Muong Xao Toi with Grilled Mackerel",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "firm white fish fillet",
+      "qty": 2550.0,
+      "exact": 2524.5,
+      "unit": "g",
+      "aisle": "fish",
+      "staple": false,
+      "recipes": [
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice"
+      ]
+    },
+    {
+      "item": "mackerel (ayala)",
+      "qty": 5.0,
+      "exact": 4.59,
+      "unit": "pc",
+      "aisle": "fish",
+      "staple": false,
+      "recipes": [
+        "Rau Muong Xao Toi with Grilled Mackerel"
+      ]
+    },
+    {
+      "item": "prawns (chemmeen)",
+      "qty": 2250.0,
+      "exact": 2249.1,
+      "unit": "g",
+      "aisle": "fish",
+      "staple": false,
+      "recipes": [
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "squid",
+      "qty": 750.0,
+      "exact": 734.4,
+      "unit": "g",
+      "aisle": "fish",
+      "staple": false,
+      "recipes": [
+        "Muc Xao Thom Squid with Pineapple & Tomato"
+      ]
+    },
+    {
+      "item": "chicken breast",
+      "qty": 850.0,
+      "exact": 826.2,
+      "unit": "g",
+      "aisle": "meat",
+      "staple": false,
+      "recipes": [
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Chicken and lemongrass rice soup with bok choy"
+      ]
+    },
+    {
+      "item": "chicken thigh (boneless)",
+      "qty": 700.0,
+      "exact": 688.5,
+      "unit": "g",
+      "aisle": "meat",
+      "staple": false,
+      "recipes": [
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua"
+      ]
+    },
+    {
+      "item": "lean beef strips",
+      "qty": 700.0,
+      "exact": 688.5,
+      "unit": "g",
+      "aisle": "meat",
+      "staple": false,
+      "recipes": [
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice"
+      ]
+    },
+    {
+      "item": "eggs",
+      "qty": 48.0,
+      "exact": 36.72,
+      "unit": "pc",
+      "aisle": "dairy",
+      "staple": false,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Bean sprout and herb salad with peanuts and a boiled egg, iced tea",
+        "Oats with banana, roasted peanuts and a boiled egg",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Khoai lang luoc (boiled sweet potato) with a boiled egg, tofu and herb salad"
+      ]
+    },
+    {
+      "item": "tofu (firm)",
+      "qty": 3400.0,
+      "exact": 3396.6,
+      "unit": "g",
+      "aisle": "dairy",
+      "staple": false,
+      "recipes": [
+        "Seared tofu with soy, chilli, ginger and spring onion",
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Dau hu sot ca chua (tofu in tomato sauce) with brown rice",
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Khoai lang luoc (boiled sweet potato) with a boiled egg, tofu and herb salad",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Cucumber and herb salad with seared tofu cubes and peanuts"
+      ]
+    },
+    {
+      "item": "brown rice",
+      "qty": 3700.0,
+      "exact": 3672.0,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Dau hu sot ca chua (tofu in tomato sauce) with brown rice",
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Rau Muong Xao Toi with Grilled Mackerel",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "brown rice noodles",
+      "qty": 500.0,
+      "exact": 481.95,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip"
+      ]
+    },
+    {
+      "item": "cashews",
+      "qty": 100.0,
+      "exact": 91.8,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Banana with lime and roasted cashews, green tea"
+      ]
+    },
+    {
+      "item": "peanuts",
+      "qty": 550.0,
+      "exact": 546.21,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Bean sprout and herb salad with peanuts and a boiled egg, iced tea",
+        "Oats with banana, roasted peanuts and a boiled egg",
+        "Dau phong rang (roasted peanuts with lime, chilli and salt) with cucumber and iced tea",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Khoai lang luoc (boiled sweet potato) with a boiled egg, tofu and herb salad",
+        "Khoai lang nuong (roasted sweet potato) with lime and peanut salt, black tea",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Cucumber and herb salad with seared tofu cubes and peanuts"
+      ]
+    },
+    {
+      "item": "rolled oats",
+      "qty": 200.0,
+      "exact": 183.6,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Oats with banana, roasted peanuts and a boiled egg"
+      ]
+    },
+    {
+      "item": "wholemeal bread roll",
+      "qty": 6.0,
+      "exact": 2.29,
+      "unit": "pc",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)"
+      ]
+    },
+    {
+      "item": "rice paper",
+      "qty": 37.0,
+      "exact": 36.72,
+      "unit": "pc",
+      "aisle": "pantry",
+      "staple": false,
+      "recipes": [
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip"
+      ]
+    }
+  ],
+  "pantry": [
+    {
+      "item": "black tea leaves",
+      "qty": 14.0,
+      "exact": 13.77,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Bean sprout and herb salad with peanuts and a boiled egg, iced tea",
+        "Dau phong rang (roasted peanuts with lime, chilli and salt) with cucumber and iced tea",
+        "Khoai lang nuong (roasted sweet potato) with lime and peanut salt, black tea"
+      ]
+    },
+    {
+      "item": "fish sauce",
+      "qty": 115.0,
+      "exact": 114.75,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Dau hu sot ca chua (tofu in tomato sauce) with brown rice",
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Bean sprout and herb salad with peanuts and a boiled egg, iced tea",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Rau Muong Xao Toi with Grilled Mackerel",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Khoai lang luoc (boiled sweet potato) with a boiled egg, tofu and herb salad",
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice",
+        "Cucumber and herb salad with seared tofu cubes and peanuts",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "green tea bags",
+      "qty": 51.0,
+      "exact": 50.49,
+      "unit": "pc",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Seared tofu with soy, chilli, ginger and spring onion",
+        "Dau hu sot ca chua (tofu in tomato sauce) with brown rice",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Banana with lime and roasted cashews, green tea",
+        "Oats with banana, roasted peanuts and a boiled egg",
+        "Khoai lang luoc (boiled sweet potato) with a boiled egg, tofu and herb salad",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Goi cuon mini (1 prawn and herb rice paper roll) with lime-fish-sauce dip",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Cucumber and herb salad with seared tofu cubes and peanuts"
+      ]
+    },
+    {
+      "item": "rice bran oil",
+      "qty": 96.5,
+      "exact": 96.39,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Dau hu sot ca chua (tofu in tomato sauce) with brown rice",
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Rau Muong Xao Toi with Grilled Mackerel",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "rice vinegar",
+      "qty": 28.0,
+      "exact": 27.54,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice"
+      ]
+    },
+    {
+      "item": "salt",
+      "qty": 20.0,
+      "exact": 19.51,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Chicken and lemongrass rice soup with bok choy",
+        "Rau Muong Xao Toi with Grilled Mackerel",
+        "Oats with banana, roasted peanuts and a boiled egg",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Dau phong rang (roasted peanuts with lime, chilli and salt) with cucumber and iced tea",
+        "Khoai lang luoc (boiled sweet potato) with a boiled egg, tofu and herb salad",
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice",
+        "Khoai lang nuong (roasted sweet potato) with lime and peanut salt, black tea",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Goi Cuon Prawn Rolls & Canh Vegetable Soup",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Canh Chua Ca Sour Fish Soup & Brown Rice"
+      ]
+    },
+    {
+      "item": "sesame oil",
+      "qty": 11.5,
+      "exact": 11.47,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Seared tofu with soy, chilli, ginger and spring onion",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan"
+      ]
+    },
+    {
+      "item": "soy sauce (low-sodium)",
+      "qty": 64.5,
+      "exact": 64.26,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Seared tofu with soy, chilli, ginger and spring onion",
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Goi Cuon Dau Hu Tofu & Egg Rice-Paper Rolls",
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan"
+      ]
+    },
+    {
+      "item": "sugar",
+      "qty": 7.0,
+      "exact": 6.88,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "tamarind",
+      "qty": 30.0,
+      "exact": 22.95,
+      "unit": "g",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Canh Chua Ca Sour Fish Soup & Brown Rice"
+      ]
+    },
+    {
+      "item": "black pepper",
+      "qty": 22.0,
+      "exact": 21.8,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Op la on wholemeal (fried eggs with tomato, cucumber and do chua)",
+        "Ca Kho To Caramelised Fish & Morning Glory",
+        "Canh Cu Cai Tofu Soup & Trung Chien Herb Omelette",
+        "Dau hu sot ca chua (tofu in tomato sauce) with brown rice",
+        "Bun Ga Nuong Lemongrass Chicken Noodle Bowl",
+        "Ca Tim Kho Eggplant & Tofu Braised with Lemongrass",
+        "Tom Rang Tieu Pepper Prawns & Gai Lan",
+        "Rau Muong Xao Toi with Grilled Mackerel",
+        "Com Ga Sa Lemongrass Chicken Plate with Do Chua",
+        "Bo Luc Lac Shaking Beef with Salad & Brown Rice",
+        "Muc Xao Thom Squid with Pineapple & Tomato",
+        "Chao nam dau hu (shiitake and tofu brown rice congee)",
+        "Ca Hap Gung Steamed Fish with Ginger & Gai Lan",
+        "Chao ca (fish and ginger brown rice congee)",
+        "Tom Rim Braised Prawns & Garlic Bok Choy"
+      ]
+    },
+    {
+      "item": "cinnamon stick",
+      "qty": 2.0,
+      "exact": 1.15,
+      "unit": "pc",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Oats with banana, roasted peanuts and a boiled egg"
+      ]
+    },
+    {
+      "item": "turmeric powder",
+      "qty": 1.5,
+      "exact": 1.15,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Rau Muong Xao Toi with Grilled Mackerel"
+      ]
+    }
+  ]
+}
