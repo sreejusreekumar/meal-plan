@@ -1,7 +1,7 @@
 {
-  "version": "3b6d6a8901e1",
-  "current": "2026-W49",
-  "next": "2026-W50",
+  "version": "3d99ffade3f8",
+  "current": "2026-W50",
+  "next": "2026-W51",
   "weeks": [
     {
       "week": "2026-W43",
@@ -66,6 +66,14 @@
         "vietnamese"
       ],
       "file": "2026-W50.json"
+    },
+    {
+      "week": "2026-W51",
+      "startDate": "2026-12-14",
+      "cuisines": [
+        "north-indian"
+      ],
+      "file": "2026-W51.json"
     }
   ]
 }

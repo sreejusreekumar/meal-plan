@@ -1,0 +1,1154 @@
+{
+  "week": "2026-W51",
+  "servings": 4.59,
+  "buy": [
+    {
+      "item": "brinjal (eggplant)",
+      "qty": 1000.0,
+      "exact": 918.0,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Baingan Bharta, Phulka, Sprout Salad & Curd"
+      ]
+    },
+    {
+      "item": "cabbage",
+      "qty": 1000.0,
+      "exact": 918.0,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi"
+      ]
+    },
+    {
+      "item": "capsicum",
+      "qty": 7.0,
+      "exact": 6.88,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Paneer & vegetable wholemeal sandwich",
+        "Paneer bhurji & phulka",
+        "Tofu Bhurji, Phulka & Salad",
+        "Chicken Tikka, Green Salad & Phulka"
+      ]
+    },
+    {
+      "item": "carrot",
+      "qty": 7.0,
+      "exact": 6.88,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Tofu Bhurji, Phulka & Salad",
+        "Methi Machhi & Brown Basmati",
+        "Masala oats with vegetables & boiled egg"
+      ]
+    },
+    {
+      "item": "cauliflower",
+      "qty": 500.0,
+      "exact": 459.0,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Gobi-paneer paratha with curd"
+      ]
+    },
+    {
+      "item": "coriander leaves",
+      "qty": 15.0,
+      "exact": 14.46,
+      "unit": "bunch",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Matar Paneer & Phulka",
+        "Paneer & vegetable wholemeal sandwich",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Cucumber-sprout chaat & ginger black tea",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Poha with peanuts & peas",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Moong dal chilla with spinach & paneer crumble",
+        "Bhuna chana with lemon & onion, black tea",
+        "Tofu Bhurji, Phulka & Salad",
+        "Gobi-paneer paratha with curd",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Masala oats with vegetables & boiled egg",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Boiled peanut chaat & green tea",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "cucumber",
+      "qty": 29.0,
+      "exact": 28.69,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Matar Paneer & Phulka",
+        "Paneer & vegetable wholemeal sandwich",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Cucumber-sprout chaat & ginger black tea",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Palak Paneer & Phulkas",
+        "Tofu Bhurji, Phulka & Salad",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Boiled peanut chaat & green tea"
+      ]
+    },
+    {
+      "item": "fenugreek leaves (methi)",
+      "qty": 3.0,
+      "exact": 2.29,
+      "unit": "bunch",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Methi Machhi & Brown Basmati"
+      ]
+    },
+    {
+      "item": "french beans",
+      "qty": 150.0,
+      "exact": 137.7,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Masala oats with vegetables & boiled egg"
+      ]
+    },
+    {
+      "item": "garlic",
+      "qty": 300.0,
+      "exact": 257.04,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Matar Paneer & Phulka",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Palak Paneer & Phulkas",
+        "Tofu Bhurji, Phulka & Salad",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "ginger",
+      "qty": 300.0,
+      "exact": 279.99,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Spiced chaas & roasted almonds",
+        "Matar Paneer & Phulka",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Cucumber-sprout chaat & ginger black tea",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Roasted pumpkin seeds & ginger tea",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Moong dal chilla with spinach & paneer crumble",
+        "Palak Paneer & Phulkas",
+        "Tofu Bhurji, Phulka & Salad",
+        "Gobi-paneer paratha with curd",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Masala oats with vegetables & boiled egg",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "green chilli",
+      "qty": 44.0,
+      "exact": 43.61,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Matar Paneer & Phulka",
+        "Paneer & vegetable wholemeal sandwich",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Poha with peanuts & peas",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Moong dal chilla with spinach & paneer crumble",
+        "Palak Paneer & Phulkas",
+        "Tofu Bhurji, Phulka & Salad",
+        "Gobi-paneer paratha with curd",
+        "Methi Machhi & Brown Basmati",
+        "Masala oats with vegetables & boiled egg",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "lemon",
+      "qty": 26.0,
+      "exact": 25.25,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Matar Paneer & Phulka",
+        "Paneer & vegetable wholemeal sandwich",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Cucumber-sprout chaat & ginger black tea",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Poha with peanuts & peas",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Roasted pumpkin seeds & ginger tea",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Palak Paneer & Phulkas",
+        "Bhuna chana with lemon & onion, black tea",
+        "Tofu Bhurji, Phulka & Salad",
+        "Gobi-paneer paratha with curd",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Boiled peanut chaat & green tea",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "mint leaves",
+      "qty": 5.0,
+      "exact": 4.59,
+      "unit": "bunch",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Spiced chaas & roasted almonds",
+        "Paneer & vegetable wholemeal sandwich",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Chicken Tikka, Green Salad & Phulka"
+      ]
+    },
+    {
+      "item": "mushrooms",
+      "qty": 400.0,
+      "exact": 367.2,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice"
+      ]
+    },
+    {
+      "item": "okra (bhindi)",
+      "qty": 600.0,
+      "exact": 550.8,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "onion",
+      "qty": 50.0,
+      "exact": 49.34,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Matar Paneer & Phulka",
+        "Paneer & vegetable wholemeal sandwich",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Cucumber-sprout chaat & ginger black tea",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Poha with peanuts & peas",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Moong dal chilla with spinach & paneer crumble",
+        "Palak Paneer & Phulkas",
+        "Bhuna chana with lemon & onion, black tea",
+        "Tofu Bhurji, Phulka & Salad",
+        "Gobi-paneer paratha with curd",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Masala oats with vegetables & boiled egg",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Boiled peanut chaat & green tea",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "salad leaves (mixed)",
+      "qty": 1150.0,
+      "exact": 1147.5,
+      "unit": "g",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Tofu Bhurji, Phulka & Salad",
+        "Chicken Tikka, Green Salad & Phulka"
+      ]
+    },
+    {
+      "item": "spinach",
+      "qty": 4.0,
+      "exact": 3.44,
+      "unit": "bunch",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Moong dal chilla with spinach & paneer crumble",
+        "Palak Paneer & Phulkas"
+      ]
+    },
+    {
+      "item": "tomato",
+      "qty": 43.0,
+      "exact": 42.46,
+      "unit": "pc",
+      "aisle": "produce",
+      "staple": false,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Matar Paneer & Phulka",
+        "Paneer & vegetable wholemeal sandwich",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Cucumber-sprout chaat & ginger black tea",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Palak Paneer & Phulkas",
+        "Bhuna chana with lemon & onion, black tea",
+        "Tofu Bhurji, Phulka & Salad",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Masala oats with vegetables & boiled egg",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Boiled peanut chaat & green tea",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "firm white fish fillet",
+      "qty": 2100.0,
+      "exact": 2065.5,
+      "unit": "g",
+      "aisle": "fish",
+      "staple": false,
+      "recipes": [
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Methi Machhi & Brown Basmati"
+      ]
+    },
+    {
+      "item": "grouper (kalava) fillet",
+      "qty": 700.0,
+      "exact": 688.5,
+      "unit": "g",
+      "aisle": "fish",
+      "staple": false,
+      "recipes": [
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice"
+      ]
+    },
+    {
+      "item": "sardines (mathi)",
+      "qty": 10.0,
+      "exact": 9.18,
+      "unit": "pc",
+      "aisle": "fish",
+      "staple": false,
+      "recipes": [
+        "Tawa Fish Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "chicken (bone-in curry cut)",
+      "qty": 1700.0,
+      "exact": 1652.4,
+      "unit": "g",
+      "aisle": "meat",
+      "staple": false,
+      "recipes": [
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka"
+      ]
+    },
+    {
+      "item": "chicken thigh (boneless)",
+      "qty": 700.0,
+      "exact": 688.5,
+      "unit": "g",
+      "aisle": "meat",
+      "staple": false,
+      "recipes": [
+        "Chicken Tikka, Green Salad & Phulka"
+      ]
+    },
+    {
+      "item": "eggs",
+      "qty": 24.0,
+      "exact": 13.77,
+      "unit": "pc",
+      "aisle": "dairy",
+      "staple": false,
+      "recipes": [
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Masala oats with vegetables & boiled egg"
+      ]
+    },
+    {
+      "item": "low-fat milk",
+      "qty": 500.0,
+      "exact": 459.0,
+      "unit": "ml",
+      "aisle": "dairy",
+      "staple": false,
+      "recipes": [
+        "Paneer & vegetable wholemeal sandwich"
+      ]
+    },
+    {
+      "item": "low-fat yoghurt (curd)",
+      "qty": 6500.0,
+      "exact": 6426.0,
+      "unit": "g",
+      "aisle": "dairy",
+      "staple": false,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Spiced chaas & roasted almonds",
+        "Matar Paneer & Phulka",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Poha with peanuts & peas",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Moong dal chilla with spinach & paneer crumble",
+        "Gobi-paneer paratha with curd",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Masala oats with vegetables & boiled egg",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "paneer",
+      "qty": 1650.0,
+      "exact": 1629.45,
+      "unit": "g",
+      "aisle": "dairy",
+      "staple": false,
+      "recipes": [
+        "Matar Paneer & Phulka",
+        "Paneer & vegetable wholemeal sandwich",
+        "Paneer bhurji & phulka",
+        "Moong dal chilla with spinach & paneer crumble",
+        "Palak Paneer & Phulkas",
+        "Gobi-paneer paratha with curd"
+      ]
+    },
+    {
+      "item": "tofu (firm)",
+      "qty": 700.0,
+      "exact": 688.5,
+      "unit": "g",
+      "aisle": "dairy",
+      "staple": false,
+      "recipes": [
+        "Tofu Bhurji, Phulka & Salad"
+      ]
+    },
+    {
+      "item": "almonds",
+      "qty": 150.0,
+      "exact": 114.75,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Spiced chaas & roasted almonds",
+        "Roasted makhana with turmeric & black tea"
+      ]
+    },
+    {
+      "item": "besan (chickpea flour)",
+      "qty": 400.0,
+      "exact": 321.3,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Amritsari Baked Fish, Salad & Phulka"
+      ]
+    },
+    {
+      "item": "black chickpeas (kadala)",
+      "qty": 200.0,
+      "exact": 114.75,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Bhuna chana with lemon & onion, black tea"
+      ]
+    },
+    {
+      "item": "brown basmati rice",
+      "qty": 600.0,
+      "exact": 550.8,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Methi Machhi & Brown Basmati"
+      ]
+    },
+    {
+      "item": "cashews",
+      "qty": 50.0,
+      "exact": 36.72,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Matar Paneer & Phulka"
+      ]
+    },
+    {
+      "item": "green gram (cherupayar)",
+      "qty": 400.0,
+      "exact": 321.3,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Cucumber-sprout chaat & ginger black tea",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd"
+      ]
+    },
+    {
+      "item": "makhana (foxnuts)",
+      "qty": 100.0,
+      "exact": 91.8,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Roasted makhana with turmeric & black tea"
+      ]
+    },
+    {
+      "item": "masoor dal",
+      "qty": 500.0,
+      "exact": 413.1,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "peanuts",
+      "qty": 200.0,
+      "exact": 183.6,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Poha with peanuts & peas",
+        "Boiled peanut chaat & green tea"
+      ]
+    },
+    {
+      "item": "poha (flattened rice)",
+      "qty": 200.0,
+      "exact": 160.65,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Poha with peanuts & peas"
+      ]
+    },
+    {
+      "item": "pumpkin seeds",
+      "qty": 100.0,
+      "exact": 91.8,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Roasted pumpkin seeds & ginger tea"
+      ]
+    },
+    {
+      "item": "rolled oats",
+      "qty": 200.0,
+      "exact": 160.65,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Masala oats with vegetables & boiled egg"
+      ]
+    },
+    {
+      "item": "walnuts",
+      "qty": 100.0,
+      "exact": 91.8,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Walnuts & cardamom black coffee"
+      ]
+    },
+    {
+      "item": "whole-wheat atta",
+      "qty": 2800.0,
+      "exact": 2776.95,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Matar Paneer & Phulka",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Palak Paneer & Phulkas",
+        "Tofu Bhurji, Phulka & Salad",
+        "Gobi-paneer paratha with curd",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "wholemeal bread",
+      "qty": 16.0,
+      "exact": 9.18,
+      "unit": "pc",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Paneer & vegetable wholemeal sandwich"
+      ]
+    },
+    {
+      "item": "yellow moong dal",
+      "qty": 300.0,
+      "exact": 229.5,
+      "unit": "g",
+      "aisle": "grains",
+      "staple": false,
+      "recipes": [
+        "Moong dal chilla with spinach & paneer crumble"
+      ]
+    },
+    {
+      "item": "green peas (frozen)",
+      "qty": 1500.0,
+      "exact": 1422.9,
+      "unit": "g",
+      "aisle": "frozen",
+      "staple": false,
+      "recipes": [
+        "Matar Paneer & Phulka",
+        "Poha with peanuts & peas",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Tofu Bhurji, Phulka & Salad",
+        "Masala oats with vegetables & boiled egg"
+      ]
+    }
+  ],
+  "pantry": [
+    {
+      "item": "curry leaves",
+      "qty": 10.0,
+      "exact": 9.18,
+      "unit": "sprig",
+      "aisle": "produce",
+      "staple": true,
+      "recipes": [
+        "Poha with peanuts & peas",
+        "Masala oats with vegetables & boiled egg"
+      ]
+    },
+    {
+      "item": "black tea leaves",
+      "qty": 32.5,
+      "exact": 32.13,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Paneer & vegetable wholemeal sandwich",
+        "Cucumber-sprout chaat & ginger black tea",
+        "Roasted makhana with turmeric & black tea",
+        "Paneer bhurji & phulka",
+        "Roasted pumpkin seeds & ginger tea",
+        "Bhuna chana with lemon & onion, black tea"
+      ]
+    },
+    {
+      "item": "coffee powder",
+      "qty": 5.0,
+      "exact": 4.59,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Walnuts & cardamom black coffee"
+      ]
+    },
+    {
+      "item": "ghee",
+      "qty": 7.0,
+      "exact": 6.88,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Roasted makhana with turmeric & black tea",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "green tea bags",
+      "qty": 5.0,
+      "exact": 4.59,
+      "unit": "pc",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Boiled peanut chaat & green tea"
+      ]
+    },
+    {
+      "item": "rice bran oil",
+      "qty": 99.0,
+      "exact": 98.69,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Matar Paneer & Phulka",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Poha with peanuts & peas",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Moong dal chilla with spinach & paneer crumble",
+        "Palak Paneer & Phulkas",
+        "Tofu Bhurji, Phulka & Salad",
+        "Gobi-paneer paratha with curd",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Masala oats with vegetables & boiled egg",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "salt",
+      "qty": 75.0,
+      "exact": 74.59,
+      "unit": "tsp",
+      "aisle": "pantry",
+      "staple": true,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Spiced chaas & roasted almonds",
+        "Matar Paneer & Phulka",
+        "Paneer & vegetable wholemeal sandwich",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Cucumber-sprout chaat & ginger black tea",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Poha with peanuts & peas",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Roasted makhana with turmeric & black tea",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Roasted pumpkin seeds & ginger tea",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Moong dal chilla with spinach & paneer crumble",
+        "Palak Paneer & Phulkas",
+        "Tofu Bhurji, Phulka & Salad",
+        "Gobi-paneer paratha with curd",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Masala oats with vegetables & boiled egg",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Boiled peanut chaat & green tea",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "ajwain (carom seeds)",
+      "qty": 7.0,
+      "exact": 6.88,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Gobi-paneer paratha with curd",
+        "Tawa Fish Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "asafoetida",
+      "qty": 2.0,
+      "exact": 1.72,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Moong dal chilla with spinach & paneer crumble",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "bay leaf",
+      "qty": 5.0,
+      "exact": 4.59,
+      "unit": "pc",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka"
+      ]
+    },
+    {
+      "item": "black cardamom",
+      "qty": 5.0,
+      "exact": 4.59,
+      "unit": "pc",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka"
+      ]
+    },
+    {
+      "item": "black pepper",
+      "qty": 5.0,
+      "exact": 4.59,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Paneer & vegetable wholemeal sandwich",
+        "Roasted makhana with turmeric & black tea",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Roasted pumpkin seeds & ginger tea",
+        "Chicken Tikka, Green Salad & Phulka"
+      ]
+    },
+    {
+      "item": "cardamom pods",
+      "qty": 19.0,
+      "exact": 18.36,
+      "unit": "pc",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Paneer & vegetable wholemeal sandwich",
+        "Roasted makhana with turmeric & black tea",
+        "Paneer bhurji & phulka",
+        "Walnuts & cardamom black coffee"
+      ]
+    },
+    {
+      "item": "chaat masala",
+      "qty": 13.0,
+      "exact": 12.62,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Paneer & vegetable wholemeal sandwich",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Cucumber-sprout chaat & ginger black tea",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Bhuna chana with lemon & onion, black tea",
+        "Tofu Bhurji, Phulka & Salad",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Boiled peanut chaat & green tea",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "chilli powder",
+      "qty": 8.5,
+      "exact": 8.03,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Tofu Bhurji, Phulka & Salad",
+        "Gobi-paneer paratha with curd",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "cinnamon stick",
+      "qty": 2.0,
+      "exact": 1.15,
+      "unit": "pc",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Walnuts & cardamom black coffee"
+      ]
+    },
+    {
+      "item": "coriander powder",
+      "qty": 44.0,
+      "exact": 43.61,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Matar Paneer & Phulka",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Tofu Bhurji, Phulka & Salad",
+        "Methi Machhi & Brown Basmati",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "cumin seeds",
+      "qty": 33.5,
+      "exact": 33.28,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Spiced chaas & roasted almonds",
+        "Matar Paneer & Phulka",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Moong dal chilla with spinach & paneer crumble",
+        "Palak Paneer & Phulkas",
+        "Tofu Bhurji, Phulka & Salad",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Masala oats with vegetables & boiled egg",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "fenugreek seeds",
+      "qty": 1.5,
+      "exact": 1.15,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice"
+      ]
+    },
+    {
+      "item": "garam masala",
+      "qty": 22.0,
+      "exact": 21.8,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Matar Paneer & Phulka",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Palak Paneer & Phulkas",
+        "Tofu Bhurji, Phulka & Salad",
+        "Gobi-paneer paratha with curd",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "kashmiri chilli powder",
+      "qty": 25.5,
+      "exact": 25.24,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Matar Paneer & Phulka",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka",
+        "Tawa Fish Masala, Masoor Dal & Phulka"
+      ]
+    },
+    {
+      "item": "kasuri methi",
+      "qty": 22.0,
+      "exact": 21.8,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Matar Paneer & Phulka",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Palak Paneer & Phulkas",
+        "Tofu Bhurji, Phulka & Salad",
+        "Methi Machhi & Brown Basmati",
+        "Chicken Tikka, Green Salad & Phulka"
+      ]
+    },
+    {
+      "item": "mustard seeds",
+      "qty": 1.5,
+      "exact": 1.15,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Poha with peanuts & peas"
+      ]
+    },
+    {
+      "item": "turmeric powder",
+      "qty": 29.0,
+      "exact": 28.69,
+      "unit": "tsp",
+      "aisle": "spices",
+      "staple": true,
+      "recipes": [
+        "Besan chilla & mint-curd chutney",
+        "Amritsari Baked Fish, Salad & Phulka",
+        "Matar Paneer & Phulka",
+        "Tandoori Chicken, Mint Chutney & Salad",
+        "Tandoori Fish, Kachumber & Phulka",
+        "Poha with peanuts & peas",
+        "Punjabi Fish Curry, Mushroom Matar & Brown Rice",
+        "Roasted makhana with turmeric & black tea",
+        "Dhaba Chicken Curry, Cabbage Sabzi & Phulka",
+        "Paneer bhurji & phulka",
+        "Punjabi Egg Curry, Phulka & Cabbage-Matar Sabzi",
+        "Baingan Bharta, Phulka, Sprout Salad & Curd",
+        "Moong dal chilla with spinach & paneer crumble",
+        "Tofu Bhurji, Phulka & Salad",
+        "Methi Machhi & Brown Basmati",
+        "Masala oats with vegetables & boiled egg",
+        "Tawa Fish Masala, Masoor Dal & Phulka",
+        "Bhindi Masala, Masoor Dal & Phulka"
+      ]
+    }
+  ]
+}
